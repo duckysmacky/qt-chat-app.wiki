@@ -1,4 +1,4 @@
-# Проект по дисциплине технологии программирования
+[text](url)# Проект по дисциплине технологии программирования
 
 ## Участники:
 
@@ -13,14 +13,16 @@
 ## Документация
 
 ### Диаграмма классов клиент
-![клиент](https://github.com/user-attachments/assets/8e89798f-6514-4591-9c40-0c034038b15a)
+![клиент](https://github.com/user-attachments/assets/915cb687-a681-4acd-9980-2b427efaf6e5)
+
 
 ### Диаграмма классов сервер
-![сервер](https://github.com/user-attachments/assets/d0cf30f6-a8f6-4a46-9485-96d767aff947)
+![сервер](https://github.com/user-attachments/assets/c6ea062b-7a31-40f1-96f9-042034c510fc)
 
 
-### Диаграмма прецедентов использования(Use Case)
-![UseCase](https://github.com/user-attachments/assets/ef9eebd5-41a2-4a5e-be40-250cfa161132)
+
+### Shared
+![shared](https://github.com/user-attachments/assets/ad0509ca-2f1e-4e37-948f-6b044a8e2ecf)
 
 ## Ход работы
 
