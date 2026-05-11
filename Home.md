@@ -13,16 +13,16 @@
 ## Документация
 
 ### Диаграмма классов клиент
-![клиент](https://github.com/user-attachments/assets/915cb687-a681-4acd-9980-2b427efaf6e5)
+![клиент](https://github.com/user-attachments/assets/a0ecc6fd-94da-40b2-9f09-7f970fcacf6c)
 
 
 ### Диаграмма классов сервер
-![сервер](https://github.com/user-attachments/assets/c6ea062b-7a31-40f1-96f9-042034c510fc)
+![сервер](https://github.com/user-attachments/assets/96418203-f4b0-4f26-96b2-1fa440c3dfb1)
 
 
 
 ### Shared
-![shared](https://github.com/user-attachments/assets/ad0509ca-2f1e-4e37-948f-6b044a8e2ecf)
+![shared](https://github.com/user-attachments/assets/9f5c89e1-928f-4ca6-ad0d-b3261fe3c7fb)
 
 ## Ход работы
 
