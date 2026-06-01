@@ -24,6 +24,10 @@
 ### Shared
 ![shared](https://github.com/user-attachments/assets/9f5c89e1-928f-4ca6-ad0d-b3261fe3c7fb)
 
+### UseCase диаграмма 
+<img width="908" height="878" alt="use-case" src="https://github.com/user-attachments/assets/c689ac6e-6875-4a7d-8b52-86701d64632f" />
+
+
 ## Ход работы
 
 ### До 05.03
