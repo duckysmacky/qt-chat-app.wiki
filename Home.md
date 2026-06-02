@@ -27,6 +27,8 @@
 ### UseCase диаграмма 
 <img width="908" height="878" alt="use-case" src="https://github.com/user-attachments/assets/c689ac6e-6875-4a7d-8b52-86701d64632f" />
 
+## Стратегия тестирования
+[Стратегия тестирования.xlsx](https://github.com/user-attachments/files/28503710/default.xlsx)
 
 ## Ход работы
 
